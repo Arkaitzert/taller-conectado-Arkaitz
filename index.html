@@ -30,15 +30,85 @@
     </div>
   </header>
 
-  <!-- CONTENIDO PROVISIONAL (Sprint 1: sustituidlo por vuestra portada) -->
-  <main class="flex-1 max-w-5xl mx-auto px-4 py-16">
-    <p class="uppercase tracking-widest text-sm text-slate-500">Mecanizado de precisión desde 1994</p>
-    <h1 class="text-4xl font-bold mt-2">Bienvenido al taller conectado de Arkaitz</h1>
-    <p class="mt-4 text-lg text-slate-600 max-w-2xl">
-      Esta web mostrará cómo la nube y las tecnologías digitales ayudan a un taller de mecanizado:
-      partes de trabajo digitales, máquinas conectadas y propuestas de mejora.
-    </p>
-    <p class="mt-8 text-xs text-slate-400">Página provisional de la plantilla de clase.</p>
+  <main class="flex-1">
+    <section class="bg-slate-900 text-white">
+      <div class="max-w-5xl mx-auto px-4 py-16 md:py-24">
+        <p class="text-sm font-semibold uppercase tracking-widest text-amber-400">TXIRBIL Mecanizados S.L. · Bizkaia</p>
+        <h1 class="mt-4 max-w-3xl text-4xl font-bold leading-tight md:text-6xl">Mecanizado de precisión para la industria</h1>
+        <p class="mt-6 max-w-2xl text-lg leading-relaxed text-slate-300 md:text-xl">
+          Fabricamos piezas a medida siguiendo los planos y requisitos de cada cliente. Unimos experiencia de taller,
+          tecnología CNC y cuidado por cada detalle.
+        </p>
+        <a href="#quienes-somos" class="mt-8 inline-flex rounded-md bg-amber-400 px-5 py-3 font-semibold text-slate-900 hover:bg-amber-300">
+          Conoce TXIRBIL
+        </a>
+      </div>
+    </section>
+
+    <section id="quienes-somos" class="max-w-5xl mx-auto px-4 py-16 md:py-20">
+      <div class="grid gap-8 md:grid-cols-[1fr_2fr] md:items-start">
+        <div>
+          <p class="text-sm font-semibold uppercase tracking-widest text-amber-600">El taller</p>
+          <h2 class="mt-2 text-3xl font-bold text-slate-900">Quiénes somos</h2>
+        </div>
+        <div class="border-l-4 border-amber-400 pl-5">
+          <p class="text-lg leading-relaxed text-slate-700">
+            Somos un taller de mecanizado de precisión de Bizkaia, formado por 34 personas. Trabajamos para otras
+            empresas y convertimos sus planos en piezas fiables, con atención a las medidas, los acabados y los plazos.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="bg-white">
+      <div class="max-w-5xl mx-auto px-4 py-16 md:py-20">
+        <p class="text-sm font-semibold uppercase tracking-widest text-amber-600">Del plano a la pieza</p>
+        <h2 class="mt-2 text-3xl font-bold text-slate-900">Qué fabricamos</h2>
+        <p class="mt-3 max-w-2xl text-slate-600">Fabricamos componentes mecanizados para las necesidades de cada proyecto.</p>
+        <ul class="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          <li class="rounded-lg border border-slate-200 border-t-4 border-t-amber-400 bg-slate-50 p-5">
+            <h3 class="text-xl font-bold text-slate-900">Ejes y casquillos</h3>
+            <p class="mt-2 text-slate-600">Piezas cilíndricas mecanizadas con precisión.</p>
+          </li>
+          <li class="rounded-lg border border-slate-200 border-t-4 border-t-amber-400 bg-slate-50 p-5">
+            <h3 class="text-xl font-bold text-slate-900">Bridas y soportes</h3>
+            <p class="mt-2 text-slate-600">Componentes para unir, sujetar y apoyar conjuntos.</p>
+          </li>
+          <li class="rounded-lg border border-slate-200 border-t-4 border-t-amber-400 bg-slate-50 p-5">
+            <h3 class="text-xl font-bold text-slate-900">Piñones y otras piezas</h3>
+            <p class="mt-2 text-slate-600">Fabricación según plano y especificaciones del cliente.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="max-w-5xl mx-auto px-4 py-16 md:py-20">
+      <div class="grid gap-8 md:grid-cols-[1fr_2fr] md:items-start">
+        <div>
+          <p class="text-sm font-semibold uppercase tracking-widest text-amber-600">Experiencia industrial</p>
+          <h2 class="mt-2 text-3xl font-bold text-slate-900">Sectores para los que trabajamos</h2>
+        </div>
+        <ul class="grid gap-3 sm:grid-cols-3">
+          <li class="rounded-lg bg-slate-900 p-5 text-lg font-semibold text-white">Eólico</li>
+          <li class="rounded-lg bg-slate-900 p-5 text-lg font-semibold text-white">Ferroviario</li>
+          <li class="rounded-lg bg-slate-900 p-5 text-lg font-semibold text-white">Aeronáutico</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="bg-slate-100">
+      <div class="max-w-5xl mx-auto px-4 py-16 md:py-20">
+        <div class="max-w-3xl">
+          <p class="text-sm font-semibold uppercase tracking-widest text-amber-600">Nuestro entorno</p>
+          <h2 class="mt-2 text-3xl font-bold text-slate-900">Un taller conectado</h2>
+          <p class="mt-3 text-slate-600">Personas, máquinas y precisión trabajando para fabricar cada pieza.</p>
+        </div>
+        <figure class="mt-8 overflow-hidden rounded-xl bg-slate-200 shadow-md">
+          <img src="img/taller.png" alt="Vista del taller de mecanizado de TXIRBIL" class="aspect-video w-full object-cover">
+          <figcaption class="px-4 py-3 text-sm text-slate-600">Imagen generada con IA</figcaption>
+        </figure>
+      </div>
+    </section>
   </main>
 
   <footer class="bg-slate-900 text-slate-400 text-xs text-center py-6">
