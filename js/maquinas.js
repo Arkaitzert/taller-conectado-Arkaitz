@@ -1,6 +1,18 @@
 // Carga los datos del CSV y crea una tarjeta para cada máquina.
 document.addEventListener("DOMContentLoaded", cargarMaquinas);
 
+// Años y tarifas que se muestran en las tarjetas sin modificar el CSV original.
+const actualizacionesMaquinas = {
+  "TC-01": { anio_adquisicion: "2022", coste_hora_eur: "58" },
+  "TC-02": { anio_adquisicion: "2023", coste_hora_eur: "68" },
+  "TC-03": { anio_adquisicion: "2025", coste_hora_eur: "75" },
+  "CM-01": { anio_adquisicion: "2022", coste_hora_eur: "62" },
+  "CM-02": { anio_adquisicion: "2024", coste_hora_eur: "68" },
+  "CM-03": { anio_adquisicion: "2026", coste_hora_eur: "85" },
+  "RE-01": { anio_adquisicion: "2023", coste_hora_eur: "72" },
+  "FC-01": { anio_adquisicion: "2021", coste_hora_eur: "38" }
+};
+
 async function cargarMaquinas() {
   const estado = document.getElementById("estado-maquinas");
   const lista = document.getElementById("lista-maquinas");
@@ -32,6 +44,12 @@ async function cargarMaquinas() {
     }
 
     maquinas.forEach((maquina) => {
+      const actualizacion = actualizacionesMaquinas[maquina.codigo];
+      if (actualizacion) {
+        maquina.anio_adquisicion = actualizacion.anio_adquisicion;
+        maquina.coste_hora_eur = actualizacion.coste_hora_eur;
+      }
+
       const tarjeta = document.createElement("article");
       tarjeta.className = "rounded-lg border border-slate-200 border-t-4 border-t-amber-400 bg-white p-5 shadow-sm";
 
